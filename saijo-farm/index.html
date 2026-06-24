@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西条農業高校 課題サイト</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; background-color: #f1f8e9; color: #333; margin: 0; padding: 20px; }
+        header { background: #2e7d32; color: white; text-align: center; padding: 20px; border-radius: 8px; }
+        nav { text-align: center; margin: 20px 0; }
+        nav a { margin: 0 10px; color: #2e7d32; font-weight: bold; text-decoration: none; }
+        .crop-section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .crop-image { width: 100%; max-width: 400px; height: auto; display: block; margin: 15px 0; border-radius: 4px; }
+        ul { background: #e8f5e9; padding: 15px 30px; border-radius: 4px; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { border: 1px solid #ccc; padding: 10px; text-align: center; }
+        th { background: #2e7d32; color: white; }
+        .btn-container { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+        .btn { display: inline-block; text-align: center; background: #2e7d32; color: white; padding: 10px; text-decoration: none; border-radius: 4px; font-weight: bold; }
+        .btn-orange { background: #f57c00; }
+        .js-clicked { background: #555 !important; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>私が育てたい農作物（トマト & みかん）</h1>
+    </header>
+    <nav>
+        <a href="#tomato">トマト</a> | <a href="#mikan">温州みかん</a>
+    </nav>
+    <main>
+        <section id="tomato" class="crop-section">
+            <h2>🍅 トマト（桃太郎など）</h2>
+            <p>トマトは家庭菜園でも非常に人気が高く、栄養価が豊富な夏野菜の代表格です。太陽の光をたっぷりと浴びることで、リコピンやビタミンCが豊富に蓄えられます。もぎたての新鮮さを味わえるのが最大の魅力です。</p>
+            <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?w=400" alt="トマト" class="crop-image">
+            <h3>栽培のポイント</h3>
+            <ul>
+                <li>日当たりと風通しの良い場所を選んで栽培する。</li>
+                <li>わき芽は小さいうちに早めに摘み取り、栄養を集中させる。</li>
+                <li>水やりは土の表面が乾いてからたっぷりと与える。</li>
+            </ul>
+            <h3>栽培情報</h3>
+            <table>
+                <tr><th>種まき時期</th><th>収穫時期</th><th>難易度</th></tr>
+                <tr><td>3月〜4月</td><td>7月〜9月</td><td>★★☆☆☆（普通）</td></tr>
+            </table>
+            <div class="btn-container">
+                <a href="https://saijo-ah.esnet.ed.jp/" target="_blank" class="btn">ボタン①：西条農業高校のサイトを開く</a>
+                <a href="https://sakata-tsushin.com/oyak立ち/vegetable/tomato.html" target="_blank" class="btn btn-orange">ボタン②：トマトの栽培方法（サカタのタネ）</a>
+                <button class="btn" style="background:#777; border:none; cursor:pointer;" onclick="this.innerText='クリックされました！🎉'; this.classList.add('js-clicked')">ここをクリック（JavaScript）</button>
+            </div>
+        </section>
+        <section id="mikan" class="crop-section">
+            <h2>🍊 温州みかん</h2>
+            <p>愛媛県といえば美味しいみかんの産地として全国的に有名です。温暖な気候と瀬戸内海からの潮風が美味しい柑橘を育てます。秋から冬にかけて鮮やかなオレンジ色の実を実らせます。</p>
+            <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?w=400" alt="みかん" class="crop-image">
+            <h3>栽培のポイント</h3>
+            <ul>
+                <li>太陽光がしっかり当たる日当たりの良い場所に植える。</li>
+                <li>春先に適切な枝切り（剪定）を行い、光が届くようにする。</li>
+                <li>実がなりすぎた場合は、夏に間引き（摘果）をする。</li>
+            </ul>
+            <table>
+                <tr><th>苗木植え付け</th><th>収穫時期</th><th>難易度</th></tr>
+                <tr><td>3月〜4月</td><td>10月〜12月</td><td>★★★☆☆（やや難）</td></tr>
+            </table>
+            <div class="btn-container">
+                <a href="https://saijo-ah.esnet.ed.jp/" target="_blank" class="btn">ボタン①：西条農業高校のサイトを開く</a>
+                <a href="https://www.takii.co.jp/tsk/manual/mikan.html" target="_blank" class="btn btn-orange">ボタン②：みかんの栽培方法（タキイ種苗）</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
